@@ -4,7 +4,7 @@ from langchain_openrouter import ChatOpenRouter
 from openai import OpenAI
 from pydantic import BaseModel
 
-from quizgecko_core.core.config import settings
+from quizgecko.core.config import settings
 
 def get_structured_model(schema: type[BaseModel]):
     """Return the text model, set up to answer with a validated `schema` object."""
@@ -19,6 +19,7 @@ def get_chat_model(model: str, **options) -> ChatOpenRouter:
 
     `options` are passed to ChatOpenRouter, such as `plugins`.
     """
+    options.setdefault("max_tokens", 4096)
     return ChatOpenRouter(model=model, api_key=settings.openrouter_api_key, **options)
 
 

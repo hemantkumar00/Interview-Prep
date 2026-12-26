@@ -3,9 +3,9 @@ from pathlib import Path
 
 from langchain_core.prompts import ChatPromptTemplate
 
-from quizgecko_core.core.config import settings
-from quizgecko_core.multimodal.structured import ExtractedContent
-from quizgecko_core.core.llm import TEXT_OUTPUT, get_chat_model, require_model
+from quizgecko.core.config import settings
+from quizgecko.multimodal.structured import ExtractedContent
+from quizgecko.core.llm import TEXT_OUTPUT, get_chat_model, require_model
 
 
 IMAGE_TYPES = {

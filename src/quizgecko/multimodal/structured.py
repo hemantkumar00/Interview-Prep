@@ -16,7 +16,7 @@ EXTRACTION_PROMPT = ChatPromptTemplate.from_messages(
             ("Extract information from the learning materal. "
             "Use only what the material says.")
         ),
-        ("huma", "{text}")
+        ("human", "{text}")
     ]
 )
 
